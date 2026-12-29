@@ -12,7 +12,7 @@ The texts are ordered roughly by the importance of the results. Under every theo
 6. [Realization spaces of hypersimplices](#6-realization-spaces-of-hypersimplices): the exact dimension at the standard hypersimplex
 7. [Projectively unique order polytopes](#7-projectively-unique-order-polytopes): counterexamples to a conjecture of Bogart, Gouveia and Torres
 
-Throughout, $f_k$ is the number of $k$-dimensional faces of a polytope, and $f_{0,d-1}$ is the number of pairs of a vertex and a facet that contains it.
+Throughout, $`f_k`$ is the number of $`k`$-dimensional faces of a polytope, and $`f_{0,d-1}`$ is the number of pairs of a vertex and a facet that contains it.
 
 ---
 
@@ -20,31 +20,31 @@ Throughout, $f_k$ is the number of $k$-dimensional faces of a polytope, and $f_{
 
 [Text](polytopes/lower-bound-inequalities/main.pdf), 22 pages
 
-**Notation.** For a polytope $F$ let $g_1(F) = f_0(F) - \dim F - 1$; this is $0$ exactly for simplices. For a $d$-polytope $P$ let $g_{1,j}$ be the sum of $g_1(F)$ over all $j$-dimensional faces $F$ of $P$. Let $\varphi_k(n,d)$ be the number of $k$-faces of a stacked $d$-polytope with $n$ vertices. For $d \ge 4$, a $d$-polytope is *elementary* if its toric number $g_2$ is $0$.
+**Notation.** For a polytope $`F`$ let $`g_1(F) = f_0(F) - \dim F - 1`$; this is $`0`$ exactly for simplices. For a $`d`$-polytope $`P`$ let $`g_{1,j}`$ be the sum of $`g_1(F)`$ over all $`j`$-dimensional faces $`F`$ of $`P`$. Let $`\varphi_k(n,d)`$ be the number of $`k`$-faces of a stacked $`d`$-polytope with $`n`$ vertices. For $`d \ge 4`$, a $`d`$-polytope is *elementary* if its toric number $`g_2`$ is $`0`$.
 
-**Theorem 1** (Kalai's Conjecture 17 for convex polytopes). *Let $P$ be a convex $d$-polytope with $n$ vertices, $d \ge 2$. Then*
+**Theorem 1** (Kalai's Conjecture 17 for convex polytopes). *Let $`P`$ be a convex $`d`$-polytope with $`n`$ vertices, $`d \ge 2`$. Then*
 
 ```math
 f_k + g_{1,k} + g_{1,k+1} \;\ge\; \varphi_k(n,d) \quad (0 \le k \le d-2), \qquad f_{d-1} + g_{1,d-1} \;\ge\; \varphi_{d-1}(n,d).
 ```
 
-*For $d \ge 4$, equality for one $k \ge 1$ holds if and only if $P$ is elementary, and then equality holds for all $k$.*
+*For $`d \ge 4`$, equality for one $`k \ge 1`$ holds if and only if $`P`$ is elementary, and then equality holds for all $`k`$.*
 
-**Corollary 2.** *Every convex $d$-polytope, $d \ge 2$, satisfies*
+**Corollary 2.** *Every convex $`d`$-polytope, $`d \ge 2`$, satisfies*
 
 ```math
 f_{0,d-1} \;\ge\; (d-1)\,(f_0 + f_{d-1}) - (d+1)(d-2).
 ```
 
-*For $d \ge 4$, equality holds if and only if $P$ is elementary.*
+*For $`d \ge 4`$, equality holds if and only if $`P`$ is elementary.*
 
-**Theorem 3** (Kalai's Conjecture 18 for convex polytopes, with corrected indices). *The inequalities of Theorem 1 are the case $m = 1$ of a family of inequalities with $g_0, \dots, g_m$ in place of $g_0, g_1$. These hold for all convex $d$-polytopes and all $m \ge 0$, with equality for $m \ge \lfloor d/2 \rfloor$.*
+**Theorem 3** (Kalai's Conjecture 18 for convex polytopes, with corrected indices). *The inequalities of Theorem 1 are the case $`m = 1`$ of a family of inequalities with $`g_0, \dots, g_m`$ in place of $`g_0, g_1`$. These hold for all convex $`d`$-polytopes and all $`m \ge 0`$, with equality for $`m \ge \lfloor d/2 \rfloor`$.*
 
 **Notes**
 - *In the text:* Theorem 1.2, Corollary 1.3, Theorem 1.5.
 - *Proof:* by hand. It uses published theorems, above all Karu's hard Lefschetz theorem for all convex polytopes.
-- *Before:* Barnette (1973) proved the lower bound theorem for simplicial polytopes. The case $k = 1$ of Theorem 1 is due to Whiteley and Kalai.
-- *Open:* abstract polytopes, which Kalai's Conjecture 17 includes; the case of equality in Theorem 3 for $m \ge 2$.
+- *Before:* Barnette (1973) proved the lower bound theorem for simplicial polytopes. The case $`k = 1`$ of Theorem 1 is due to Whiteley and Kalai.
+- *Open:* abstract polytopes, which Kalai's Conjecture 17 includes; the case of equality in Theorem 3 for $`m \ge 2`$.
 
 ---
 
@@ -52,34 +52,34 @@ f_{0,d-1} \;\ge\; (d-1)\,(f_0 + f_{d-1}) - (d+1)(d-2).
 
 [Text](polytopes/elementary-polytopes/main.pdf), 329 pages
 
-**Notation.** *Elementary* is defined in Section 1; for a 4-polytope it means $f_{0,3} = 3(f_0 + f_3) - 10$. All 3-polytopes are elementary. A *section* of a $d$-polytope is a set of $d$ vertices, every $d-1$ of them in a common facet, but not all $d$. A polytope can be cut along a section into two; the inverse operation is a *gluing*, and it needs a condition on simple vertices. A *removal move* removes a simple vertex and takes the convex hull of the others, or it is the polar operation.
+**Notation.** *Elementary* is defined in Section 1; for a 4-polytope it means $`f_{0,3} = 3(f_0 + f_3) - 10`$. All 3-polytopes are elementary. A *section* of a $`d`$-polytope is a set of $`d`$ vertices, every $`d-1`$ of them in a common facet, but not all $`d`$. A polytope can be cut along a section into two; the inverse operation is a *gluing*, and it needs a condition on simple vertices. A *removal move* removes a simple vertex and takes the convex hull of the others, or it is the polar operation.
 
-**Theorem 4.** *Let $d \ge 4$. A $d$-polytope is elementary if and only if it can be obtained by gluing from simplices, iterated pyramids over 3-polytopes with 4-connected graph, and iterated pyramids over the hypersimplices $\Delta(m,2)$, $5 \le m \le d+1$.*
+**Theorem 4.** *Let $`d \ge 4`$. A $`d`$-polytope is elementary if and only if it can be obtained by gluing from simplices, iterated pyramids over 3-polytopes with 4-connected graph, and iterated pyramids over the hypersimplices $`\Delta(m,2)`$, $`5 \le m \le d+1`$.*
 
-**Theorem 5.** *Let $d \ge 3$. A $d$-polytope is elementary if and only if removal moves transform it into the simplex.*
+**Theorem 5.** *Let $`d \ge 3`$. A $`d`$-polytope is elementary if and only if removal moves transform it into the simplex.*
 
-**Theorem 6.** *Let $P$ be an elementary $d$-polytope, $d \ge 3$. Modulo affine maps, the realization space of $P$ is diffeomorphic to $\mathbb{R}^N$ with $N = f_0 + f_{d-1} - 2(d+1)$. There is a realization in which every combinatorial automorphism of $P$ is induced by an isometry.*
+**Theorem 6.** *Let $`P`$ be an elementary $`d`$-polytope, $`d \ge 3`$. Modulo affine maps, the realization space of $`P`$ is diffeomorphic to $`\mathbb{R}^N`$ with $`N = f_0 + f_{d-1} - 2(d+1)`$. There is a realization in which every combinatorial automorphism of $`P`$ is induced by an isometry.*
 
-**Theorem 7** (two conjectures of Kalai). *Every elementary polytope has a realization with rational coordinates, and the graph of every elementary $d$-polytope, $d \ge 3$, is $(d+1)$-colourable.*
+**Theorem 7** (two conjectures of Kalai). *Every elementary polytope has a realization with rational coordinates, and the graph of every elementary $`d`$-polytope, $`d \ge 3`$, is $`(d+1)`$-colourable.*
 
-**Theorem 8** (counterexample to a stronger conjecture of Kalai). *For every $d \ge 4$ there is an elementary $d$-polytope whose 2-faces can be triangulated without new vertices such that the resulting graph is not $(d+1)$-colourable. For $d = 4$ there is an example with 14 vertices.*
+**Theorem 8** (counterexample to a stronger conjecture of Kalai). *For every $`d \ge 4`$ there is an elementary $`d`$-polytope whose 2-faces can be triangulated without new vertices such that the resulting graph is not $`(d+1)`$-colourable. For $`d = 4`$ there is an example with 14 vertices.*
 
-**Theorem 9.** *An integer vector $(f_0, f_1, f_2, f_3)$ with $f_0 - f_1 + f_2 - f_3 = 0$ is the $f$-vector of an elementary 4-polytope if and only if*
+**Theorem 9.** *An integer vector $`(f_0, f_1, f_2, f_3)`$ with $`f_0 - f_1 + f_2 - f_3 = 0`$ is the $`f`$-vector of an elementary 4-polytope if and only if*
 
 ```math
 x = 4f_0 - 10 - f_1 \ge 0, \qquad y = 4f_3 - 10 - f_2 \ge 0, \qquad z = 4f_1 - 7f_0 - 3f_3 + 10 \ge 0
 ```
 
-*and none of the following holds: $z = 1$; or $z = 0, 2, 4$ and $x - z/2 - 3$ is divisible by 6; or $f_0 = f_3 = n$ and $f_1 = f_2 = 4n - 10$ with $n = 6, 7, 8, 12$.*
+*and none of the following holds: $`z = 1`$; or $`z = 0, 2, 4`$ and $`x - z/2 - 3`$ is divisible by 6; or $`f_0 = f_3 = n`$ and $`f_1 = f_2 = 4n - 10`$ with $`n = 6, 7, 8, 12`$.*
 
 **Theorem 10.** *Exactly seven elementary 4-polytopes are projectively unique.*
 
 **Notes**
 - *In the text:* Theorems A to E and G of the introduction, with references to the parts where they are proved.
-- *Proof:* Theorems 4 to 8 by hand; the colouring in Theorem 7 uses the four colour theorem. In Theorem 9 one vector, $(12, 38, 38, 12)$, is excluded by a computer. Theorem 10 uses a finite list made by computer.
-- *Before:* for simplicial polytopes the elementary polytopes are the stacked ones, by the lower bound theorem. For $d = 3$, Theorems 5 to 7 go back to Steinitz and Mani, and to the four colour theorem. The three inequalities in Theorem 9 are due to Bayer.
-- *Open:* a description of the elementary polytopes that is not recursive; the face numbers for $d \ge 5$.
-- The text has seven parts and many more results, for example on the uniqueness of the pieces in Theorem 4, on face numbers in higher dimensions and on 4-polytopes with $g_2 \ge 1$.
+- *Proof:* Theorems 4 to 8 by hand; the colouring in Theorem 7 uses the four colour theorem. In Theorem 9 one vector, $`(12, 38, 38, 12)`$, is excluded by a computer. Theorem 10 uses a finite list made by computer.
+- *Before:* for simplicial polytopes the elementary polytopes are the stacked ones, by the lower bound theorem. For $`d = 3`$, Theorems 5 to 7 go back to Steinitz and Mani, and to the four colour theorem. The three inequalities in Theorem 9 are due to Bayer.
+- *Open:* a description of the elementary polytopes that is not recursive; the face numbers for $`d \ge 5`$.
+- The text has seven parts and many more results, for example on the uniqueness of the pieces in Theorem 4, on face numbers in higher dimensions and on 4-polytopes with $`g_2 \ge 1`$.
 
 ---
 
@@ -87,19 +87,19 @@ x = 4f_0 - 10 - f_1 \ge 0, \qquad y = 4f_3 - 10 - f_2 \ge 0, \qquad z = 4f_1 - 7
 
 [Text](polytopes/stress-pairing/main.pdf), 39 pages
 
-**Notation.** The edges of a 4-polytope $P$, with diagonals that triangulate its 2-faces, form a bar framework. Let $S(P)$ be the space of its self-stresses; its dimension is $g_2(P)$. Let $P^{\ast}$ be the polar polytope.
+**Notation.** The edges of a 4-polytope $`P`$, with diagonals that triangulate its 2-faces, form a bar framework. Let $`S(P)`$ be the space of its self-stresses; its dimension is $`g_2(P)`$. Let $`P^{\ast}`$ be the polar polytope.
 
-**Theorem 11.** *Let $P$ be a convex 4-polytope. A stress of $P$ and a stress of $P^{\ast}$ define two 1-cycles in the boundary of $P$, a 3-sphere, with coefficients in exterior powers. Their linking number is a bilinear pairing*
+**Theorem 11.** *Let $`P`$ be a convex 4-polytope. A stress of $`P`$ and a stress of $`P^{\ast}`$ define two 1-cycles in the boundary of $`P`$, a 3-sphere, with coefficients in exterior powers. Their linking number is a bilinear pairing*
 
 ```math
 \mathrm{lk}_P : S(P) \times S(P^{\ast}) \to \mathbb{R},
 ```
 
-*well defined after the choice of an orientation, symmetric in $P$ and $P^{\ast}$, and perfect. So $S(P^{\ast})$ is canonically the dual space of $S(P)$, up to this orientation.*
+*well defined after the choice of an orientation, symmetric in $`P`$ and $`P^{\ast}`$, and perfect. So $`S(P^{\ast})`$ is canonically the dual space of $`S(P)`$, up to this orientation.*
 
 **Notes**
 - *In the text:* Theorem 1.1 and Corollary 1.2.
-- *Proof:* by hand. No rationality of $P$ is assumed.
+- *Proof:* by hand. No rationality of $`P`$ is assumed.
 - *Before:* Kalai asked in 1987 for a natural isomorphism between the two spaces. That they have the same dimension is known and elementary. T. Braden stated in [2006](https://arxiv.org/abs/math/0511488) that a canonical perfect pairing exists, with a sketch of proof and without a formula.
 - *Also in the text:* a formula in a Schlegel diagram (Proposition 3.6), connected sums and removal of a simple vertex (Proposition 6.1), polygons (Proposition 7.1).
 - *Open:* whether this pairing and Braden's are the same.
@@ -112,9 +112,9 @@ x = 4f_0 - 10 - f_1 \ge 0, \qquad y = 4f_3 - 10 - f_2 \ge 0, \qquad z = 4f_1 - 7
 
 **Notation.** A polytope is *projectively unique* if every polytope with the same face lattice is its image under a projective transformation.
 
-**Theorem 12.** *There is a projectively unique 4-polytope with 21 vertices and 24 facets. Its $f$-vector is $(21, 75, 78, 24)$.*
+**Theorem 12.** *There is a projectively unique 4-polytope with 21 vertices and 24 facets. Its $`f`$-vector is $`(21, 75, 78, 24)`$.*
 
-**Theorem 13.** *For every $n \ge 0$ there is a projectively unique 4-polytope with $29 + n$ vertices and $29 + n$ facets.*
+**Theorem 13.** *For every $`n \ge 0`$ there is a projectively unique 4-polytope with $`29 + n`$ vertices and $`29 + n`$ facets.*
 
 **Notes**
 - *In the text:* Theorem 1.1 and Theorem 1.2.
@@ -131,7 +131,7 @@ x = 4f_0 - 10 - f_1 \ge 0, \qquad y = 4f_3 - 10 - f_2 \ge 0, \qquad z = 4f_1 - 7
 
 **Theorem 14.** *There is a 4-polytope with 10 vertices, the bipyramid over the gyrobifastigium, whose realization space is not a topological manifold. The realization space of every 4-polytope with at most 9 vertices is a smooth manifold.*
 
-**Theorem 15.** *For every $m \ge 5$ there is a 4-polytope with $3m - 2$ vertices whose realization space is not pure: two smooth parts of different dimensions meet in it.*
+**Theorem 15.** *For every $`m \ge 5`$ there is a 4-polytope with $`3m - 2`$ vertices whose realization space is not pure: two smooth parts of different dimensions meet in it.*
 
 **Theorem 16.** *The realization space of the 24-cell is not a topological manifold at the regular 24-cell.*
 
@@ -151,20 +151,20 @@ x = 4f_0 - 10 - f_1 \ge 0, \qquad y = 4f_3 - 10 - f_2 \ge 0, \qquad z = 4f_1 - 7
 
 [Text](polytopes/hypersimplices/main.pdf), 24 pages
 
-**Notation.** The *hypersimplex* $\Delta(n,k)$ is the convex hull of all 0/1-vectors of length $n$ with exactly $k$ ones. All dimensions below are modulo projective transformations.
+**Notation.** The *hypersimplex* $`\Delta(n,k)`$ is the convex hull of all 0/1-vectors of length $`n`$ with exactly $`k`$ ones. All dimensions below are modulo projective transformations.
 
-**Theorem 19.** *Let $3 \le k \le n-3$.*
+**Theorem 19.** *Let $`3 \le k \le n-3`$.*
 
-- *(a) At the standard hypersimplex $\Delta(n,k)$ the realization space has dimension exactly $n + 1$.*
-- *(b) There is an explicit family of realizations of dimension $n + 1$, given by the Weierstrass $\sigma$-function, that converges to the standard hypersimplex.*
+- *(a) At the standard hypersimplex $`\Delta(n,k)`$ the realization space has dimension exactly $`n + 1`$.*
+- *(b) There is an explicit family of realizations of dimension $`n + 1`$, given by the Weierstrass $`\sigma`$-function, that converges to the standard hypersimplex.*
 - *(c) At generic points of this family the realization space is a smooth manifold, and all nearby realizations belong to the family.*
-- *(d) For $n \le 8$, all realizations close to the standard hypersimplex lie in the Zariski closure of the family.*
+- *(d) For $`n \le 8`$, all realizations close to the standard hypersimplex lie in the Zariski closure of the family.*
 
 **Notes**
 - *In the text:* Theorem 1.1; (a) and (b) are in the other order there.
-- *Proof:* (a) and (b) by hand; (c) needs the rank of one rational matrix, for $\Delta(6,3)$; (d) needs computer algebra.
-- *Before:* Grande, Padrol and Sanyal proved the upper bound $\binom{n-1}{2}$, which is larger than $n+1$.
-- *Open:* whether (d) holds for $n \ge 9$.
+- *Proof:* (a) and (b) by hand; (c) needs the rank of one rational matrix, for $`\Delta(6,3)`$; (d) needs computer algebra.
+- *Before:* Grande, Padrol and Sanyal proved the upper bound $`\binom{n-1}{2}`$, which is larger than $`n+1`$.
+- *Open:* whether (d) holds for $`n \ge 9`$.
 
 ---
 
@@ -172,11 +172,11 @@ x = 4f_0 - 10 - f_1 \ge 0, \qquad y = 4f_3 - 10 - f_2 \ge 0, \qquad z = 4f_1 - 7
 
 [Text](polytopes/order-polytopes/main.pdf), 17 pages
 
-**Notation.** The *order polytope* of a finite poset is the set of its order-preserving maps to $[0,1]$. A *cycle poset* is a poset whose Hasse diagram is a cycle with at least two minimal elements.
+**Notation.** The *order polytope* of a finite poset is the set of its order-preserving maps to $`[0,1]`$. A *cycle poset* is a poset whose Hasse diagram is a cycle with at least two minimal elements.
 
 **Theorem 20.** *The order polytope of every cycle poset is projectively unique.*
 
-**Corollary 21.** *For every $d \ge 6$ there is a poset with $d$ elements that has an antichain of size 3 and a projectively unique order polytope. The antichains in such posets can be arbitrarily large.*
+**Corollary 21.** *For every $`d \ge 6`$ there is a poset with $`d`$ elements that has an antichain of size 3 and a projectively unique order polytope. The antichains in such posets can be arbitrarily large.*
 
 **Proposition 22.** *No poset with at most 5 elements has the property in Corollary 21. With 6 elements there are exactly 3 such posets, and with 7 elements exactly 25.*
 
