@@ -1,0 +1,38 @@
+#import "../preamble.typ": *
+
+#heading(numbering: none)[References]
+
+#set par(justify: false, hanging-indent: 2.2em)
+#set text(size: 9.5pt)
+
+#bib("Ale05")[A. D. Alexandrov, _Convex Polyhedra_, Springer Monographs in Mathematics, Springer, Berlin, 2005.]
+#bib("BB17")[L. J. Billera, A. Björner, Face numbers of polytopes and complexes, Chapter 17 in: _Handbook of Discrete and Computational Geometry_, 3rd ed., CRC Press, Boca Raton, FL, 2017.]
+#bib("BBFK02")[G. Barthel, J.-P. Brasselet, K.-H. Fieseler, L. Kaup, Combinatorial intersection cohomology for fans, _Tohoku Math. J._ 54 (2002), 1–41; arXiv:math/0002181.]
+#bib("BK91")[M. M. Bayer, A. Klapper, A new index for polytopes, _Discrete Comput. Geom._ 6 (1991), 33–47.]
+#bib("BL03")[P. Bressler, V. A. Lunts, Intersection cohomology on nonrational polytopes, _Compositio Math._ 135 (2003), 245–278; arXiv:math/0002006.]
+#bib("BL06")[T. Braden, V. A. Lunts, Equivariant-constructible Koszul duality for dual toric varieties, _Adv. Math._ 201 (2006), 408–453; arXiv:math/0409495.]
+#bib("Bra06")[T. Braden, Remarks on the combinatorial intersection cohomology of fans, _Pure Appl. Math. Q._ 2 (2006), 1149–1186; arXiv:math/0511488.]
+#bib("CGH23")[Z. Cooperband, R. Ghrist, J. Hansen, A cosheaf theory of reciprocal figures: planar and higher genus graphic statics, preprint, arXiv:2311.12946 (2023).]
+#bib("CW82")[H. Crapo, W. Whiteley, Statics of frameworks and motions of panel structures: a projective geometric introduction, _Structural Topology_ 6 (1982), 43–82.]
+#bib("Deh16")[M. Dehn, Über die Starrheit konvexer Polyeder, _Math. Ann._ 77 (1916), 466–473.]
+#bib("Fir20")[M. Firsching, The complete enumeration of $4$-polytopes and $3$-spheres with nine vertices, _Israel J. Math._ 240 (2020), 417–441; arXiv:1803.05205.]
+#bib("Izm09")[I. Izmestiev, Projective background of the infinitesimal rigidity of frameworks, _Geom. Dedicata_ 140 (2009), 183–203; arXiv:0804.2694.]
+#bib("Izm14")[I. Izmestiev, Infinitesimal rigidity of convex polyhedra through the second derivative of the Hilbert–Einstein functional, _Canad. J. Math._ 66 (2014), 783–825; arXiv:1105.5066.]
+#bib("Kal18")[G. Kalai, A mysterious duality relation for 4-dimensional polytopes, blog post, _Combinatorics and more_, 6 June 2018, with a comment by T. Braden of 7 June 2018.]
+#bib("Kal87")[G. Kalai, Rigidity and the lower bound theorem 1, _Invent. Math._ 88 (1987), 125–151.]
+#bib("Kar04")[K. Karu, Hard Lefschetz theorem for nonrational polytopes, _Invent. Math._ 157 (2004), 419–447; arXiv:math/0112087.]
+#bib("KMMS23")[O. Karpenkov, F. Mohammadi, C. Müller, B. Schulze, A differential approach to Maxwell–Cremona liftings, preprint, arXiv:2312.09891 (2023).]
+#bib("Lee96")[C. W. Lee, P.L.-spheres, convex polytopes, and stress, _Discrete Comput. Geom._ 15 (1996), 389–421.]
+#bib("McM93")[P. McMullen, On simple polytopes, _Invent. Math._ 113 (1993), 419–444.]
+#bib("McM96")[P. McMullen, Weights on polytopes, _Discrete Comput. Geom._ 15 (1996), 363–388.]
+#bib("NSW21")[A. Nixon, B. Schulze, W. Whiteley, Rigidity through a projective lens, _Appl. Sci._ 11 (2021), 11946.]
+#bib("Pak10")[I. Pak, _Lectures on Discrete and Polyhedral Geometry_, manuscript, version of 20 April 2010, `https://www.math.ucla.edu/~pak/geompol8.pdf`.]
+#bib("Sta92")[R. P. Stanley, Subdivisions and local $h$-vectors, _J. Amer. Math. Soc._ 5 (1992), 805–851.]
+#bib("SW17")[B. Schulze, W. Whiteley, Rigidity and scene analysis, Chapter 61 in: _Handbook of Discrete and Computational Geometry_, 3rd ed., CRC Press, Boca Raton, FL, 2017.]
+#bib("SWZ09")[R. Sanyal, A. Werner, G. M. Ziegler, On Kalai's conjectures concerning centrally symmetric polytopes, _Discrete Comput. Geom._ 41 (2009), 183–198; arXiv:0708.3661.]
+#bib("TW00")[T.-S. Tay, W. Whiteley, A homological interpretation of skeletal rigidity, _Adv. Appl. Math._ 25 (2000), 102–151.]
+#bib("TWW95")[T.-S. Tay, N. White, W. Whiteley, Skeletal rigidity of simplicial complexes I, II, _European J. Combin._ 16 (1995), 381–403 and 503–523.]
+#bib("Whi84")[W. Whiteley, Infinitesimally rigid polyhedra. I. Statics of frameworks, _Trans. Amer. Math. Soc._ 285 (1984), 431–465.]
+#bib("Whi87")[W. Whiteley, Rigidity and polarity I: statics of sheet structures, _Geom. Dedicata_ 22 (1987), 329–362.]
+#bib("Whi89")[W. Whiteley, Rigidity and polarity II: weaving lines and tensegrity frameworks, _Geom. Dedicata_ 30 (1989), 255–279.]
+#bib("Zie02")[G. M. Ziegler, Face numbers of $4$-polytopes and $3$-spheres, in: _Proceedings of the International Congress of Mathematicians (Beijing, 2002)_, vol. III, Higher Ed. Press, Beijing, 2002, 625–634; arXiv:math/0208073.]

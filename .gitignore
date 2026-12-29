@@ -1,0 +1,10 @@
+__pycache__/
+*.log
+polytopes/order-polytopes/code/data/
+polytopes/order-polytopes/code/output/
+polytopes/stress-pairing/code/data/firsching/
+polytopes/elementary-polytopes/code/part-*/output/
+polytopes/elementary-polytopes/code/part-1/data/firsching/
+polytopes/elementary-polytopes/code/part-2/data/
+polytopes/elementary-polytopes/code/part-5/data/
+polytopes/elementary-polytopes/code/part-7/data/firsching/
