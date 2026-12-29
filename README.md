@@ -14,7 +14,7 @@ I make them public so that people can look into them and use what they find usef
 
 | Text | What it claims |
 |---|---|
-| [The lower bound inequalities for general convex polytopes](polytopes/lower-bound-inequalities/) | Proofs of two conjectures of Kalai (1994) on the face numbers of general polytopes |
+| [The lower bound inequalities for general convex polytopes](polytopes/lower-bound-inequalities/) | Proofs, for convex polytopes, of two conjectures of Kalai (1994) on face numbers |
 | [Elementary polytopes](polytopes/elementary-polytopes/) | A complete description of the polytopes with g₂ = 0 in every dimension, and three conjectures of Kalai (1994) on them: two proofs and a counterexample |
 | [A linking pairing for the stresses of a 4-polytope and its polar](polytopes/stress-pairing/) | An explicit perfect pairing between the stresses of a 4-polytope and those of its polar, after a question of Kalai (1987) |
 | [Small projectively unique 4-polytopes](polytopes/small-projectively-unique-4-polytopes/) | A projectively unique 4-polytope with 21 vertices, and an infinite family with 29 + n vertices |
