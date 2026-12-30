@@ -4,9 +4,9 @@
 
 ## What this is
 
-Mathematics on polytopes, written by AI (Claude, by Anthropic). I, Laith Rastanawi, contributed directions and ideas and checked some parts; how much differs from text to text. AI systems also reviewed the texts, and the errors they found were corrected. But I have not checked any of the texts as a whole, and none of them is peer-reviewed, so they may still contain errors.
+Mathematics on polytopes. I, Laith Rastanawi, contributed directions and ideas and checked some parts; how much differs from text to text. The AI is Claude, by Anthropic. The errors found in the AI reviews were corrected, but none of the texts is peer-reviewed, so they may still contain errors.
 
-I make them public so that people can look into them and use what they find useful. The story behind this is in my blog post [Proofs I Can't Stand By](https://laith.rastanawi.com/blog/proofs-i-cant-stand-by/).
+I make the texts public so that people can look into them and use what they find useful. The story behind this is in my blog post [Proofs I Can't Stand By](https://laith.rastanawi.com/blog/proofs-i-cant-stand-by/).
 
 **Start here: [the main results](MAIN-RESULTS.md).** The main theorems of all texts, with notes on the proofs, on what was known before and on what is open.
 
@@ -22,10 +22,10 @@ I make them public so that people can look into them and use what they find usef
 | [Elliptic realizations of hypersimplices](polytopes/hypersimplices/) | The exact dimension of the realization space at the standard hypersimplex, and an explicit family from the Weierstrass σ-function |
 | [Projectively unique order polytopes of posets with large antichains](polytopes/order-polytopes/) | Counterexamples to a conjecture of Bogart, Gouveia and Torres on projectively unique order polytopes |
 
-Every text is independent of the others. Every folder has the same structure: a `README.md` with the claims and how they were checked, the PDF, the [Typst](https://typst.app) source and the programs.
+Every text is independent of the others. Every folder has the same structure: a `README.md` (claims, key steps, computations), the PDF, the [Typst](https://typst.app) source and the programs.
 
 ## Using it
 
-Everything here is in the public domain ([CC0](LICENSE)); you may use it freely, without asking and without mentioning this collection. I claim no priority.
+Everything here is in the public domain ([CC0](LICENSE)); you may use it freely, without asking. I claim no priority.
 
 If you find an error, or can confirm something, please open an issue, so that other readers can see it; I may not reply. If a serious error turns up, I will add a line about it at the top of this page.

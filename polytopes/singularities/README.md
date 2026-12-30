@@ -1,6 +1,6 @@
 # Singularities of realization spaces of polytopes
 
-> **Written and reviewed by AI, only parts checked by a human.** Laith Rastanawi contributed directions and ideas and checked some parts. Verify before you use anything. See the [main README](../../README.md).
+> **Written and reviewed by AI, only parts checked by a human.** Verify before you use anything. See the [main README](../../README.md).
 
 **Read:** [`main.pdf`](main.pdf)
 
@@ -18,12 +18,10 @@ The realization space of a polytope is cut out by one equation for every inciden
 
 That there are infinitely many projectively unique polytopes in every dimension at least 4 is a theorem in a [preprint of Aran S. Ziegler of December 2026](https://doi.org/10.5281/zenodo.25697872). The projectively unique polytopes of this text are interesting for another reason: their natural guess, or their slack ideal.
 
-## How it was checked
+## If you want to check it
 
-- By AI: several readings of all proofs.
-- By computer: the census of the 4-polytopes with at most 9 vertices (claim 1), the normal form of the tangent cone and a peeling order (claim 3), the lists of positive circuits (claims 4 and 5) and two saturations of ideals (claim 5). These steps are part of the proofs. All arithmetic is exact. Most of them were done with two programs. The step "all but 126 types are flag-peelable" of the census was done with one program only.
-- By a human: only parts, not the text as a whole.
-- Where to look first for a mistake: the proof that the realization space of the 24-cell is not a manifold (Theorem 4.1 (1)), that is, the description of the symmetric realizations (Lemma 4.3) and the use of Floyd's inequality. This is a guess by the AI, not a known gap.
+- **Key steps:** the proof that the realization space of the 24-cell is not a manifold (Theorem 4.1 (1)), that is, the description of the symmetric realizations (Lemma 4.3) and the use of Floyd's inequality.
+- **Computer:** the census of the 4-polytopes with at most 9 vertices (claim 1), the normal form of the tangent cone and a peeling order (claim 3), the lists of positive circuits (claims 4 and 5) and two saturations of ideals (claim 5). These steps are part of the proofs. All arithmetic is exact. Most of them were done with two programs. The step "all but 126 types are flag-peelable" of the census was done with one program only.
 
 Some theorem numbers of the literature are taken from other works that cite them. The list of references says which.
 

@@ -1,6 +1,6 @@
 # Small projectively unique 4-polytopes
 
-> **Written and reviewed by AI, only parts checked by a human.** Laith Rastanawi contributed directions and ideas and checked some parts. Verify before you use anything. See the [main README](../../README.md).
+> **Written and reviewed by AI, only parts checked by a human.** Verify before you use anything. See the [main README](../../README.md).
 
 **Read:** [`main.pdf`](main.pdf)
 
@@ -15,12 +15,10 @@ A polytope is projectively unique if all polytopes with the same face lattice ar
 
 That there are infinitely many projectively unique 4-polytopes was shown first by Aran S. Ziegler in a [preprint of December 2026](https://doi.org/10.5281/zenodo.25697872), with much larger polytopes and a different method.
 
-## How it was checked
+## If you want to check it
 
-- By AI: several independent readings of all proofs.
-- By computer: the signs of 113 explicit numbers (Lemma 5.1 and the appendix), with exact arithmetic.
-- By a human: only parts, not the text as a whole.
-- Where to look first for a mistake: the uniqueness proof (Sections 3.3 to 3.5) and, for the infinite family, the claim that the cuts are possible forever (Section 4.4). This is a guess by the AI, not a known gap.
+- **Key steps:** the uniqueness proof (Sections 3.3 to 3.5) and, for the infinite family, the claim that the cuts are possible forever (Section 4.4).
+- **Computer:** the signs of 113 explicit numbers (Lemma 5.1 and the appendix), with exact arithmetic.
 
 ## Files
 

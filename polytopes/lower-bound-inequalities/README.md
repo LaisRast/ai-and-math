@@ -1,6 +1,6 @@
 # The lower bound inequalities for general convex polytopes
 
-> **Written and reviewed by AI, only parts checked by a human.** Laith Rastanawi contributed directions and ideas and checked some parts. Verify before you use anything. See the [main README](../../README.md).
+> **Written and reviewed by AI, only parts checked by a human.** Verify before you use anything. See the [main README](../../README.md).
 
 **Read:** [`main.pdf`](main.pdf)
 
@@ -16,12 +16,11 @@ The lower bound theorem says how many faces of each dimension a simplicial polyt
 
 We did not find these proofs in the literature, but the search was limited (Section 1.3). The proofs use the hard Lefschetz theorem of Karu and other published theorems on combinatorial intersection cohomology.
 
-## How it was checked
+## If you want to check it
 
-- By AI: several separate readings of the main proofs; the last ones found no gap. The published theorems that are quoted were not checked again.
-- By computer: tests on examples and in small dimensions, see below. No proof depends on them.
-- By a human: only parts, not the text as a whole.
-- Where to look first for a mistake: Lemma 4.1, on which the inequalities rest except in the case of facets, and the case of equality (Section 5). This is a guess by the AI, not a known gap.
+- **Key steps:** Lemma 4.1, on which the inequalities rest except in the case of facets, and the case of equality (Section 5).
+- **Computer:** tests on examples and in small dimensions, see below. No proof depends on them.
+- **Quoted results:** the published theorems that are used were not checked again.
 
 ## Files
 

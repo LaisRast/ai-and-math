@@ -1,6 +1,6 @@
 # Projectively unique order polytopes of posets with large antichains
 
-> **Written and reviewed by AI, only parts checked by a human.** Laith Rastanawi contributed directions and ideas and checked some parts. Verify before you use anything. See the [main README](../../README.md).
+> **Written and reviewed by AI, only parts checked by a human.** Verify before you use anything. See the [main README](../../README.md).
 
 **Read:** [`main.pdf`](main.pdf)
 
@@ -15,12 +15,10 @@ The order polytope of a finite poset is the set of its order-preserving maps to 
 3. The same holds after chains are attached to the minimal and maximal elements (Corollary 7.1).
 4. By computer: no counterexample has fewer than 6 elements; exactly 3 have 6 elements and exactly 25 have 7 elements (Proposition 8.1).
 
-## How it was checked
+## If you want to check it
 
-- By AI: several independent readings of all proofs.
-- By computer: Proposition 8.1, the numbers in Table 1, and the statement on graphic polytopes in the introduction. All computations are exact. The case of at most 6 elements was computed with two independent programs, the case of 7 elements and the statement on graphic polytopes with one program only.
-- By a human: only parts, not the text as a whole.
-- Where to look first for a mistake: the proof of Theorem 1.1 in Section 5, and Proposition 4.4, which reduces projective uniqueness to a statement on Gale diagrams. This is a guess by the AI, not a known gap.
+- **Key steps:** the proof of Theorem 1.1 in Section 5, and Proposition 4.4, which reduces projective uniqueness to a statement on Gale diagrams.
+- **Computer:** Proposition 8.1, the numbers in Table 1, and the statement on graphic polytopes in the introduction. All computations are exact. The case of at most 6 elements was computed with two independent programs, the case of 7 elements and the statement on graphic polytopes with one program only.
 
 Not settled: the statement numbers of the cited papers are those of the arXiv versions; the PhD thesis of J. C. Torres (2020), which treats the same subject, could not be read.
 

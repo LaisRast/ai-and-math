@@ -16,7 +16,7 @@
 
   The errors found in the reviews were corrected. But no person has checked the text as a whole, and it is not peer-reviewed, so theorems and proofs may still contain errors.
 
-  If you find something useful here, verify it yourself first. No priority is claimed. You may use everything freely, without asking and without mentioning this text.
+  If you find something useful here, verify it yourself first. No priority is claimed. You may use everything freely, without asking.
 ]
 
 // ---------- numbering ----------

@@ -1,6 +1,6 @@
 # Elliptic realizations of hypersimplices and the dimension of their realization spaces
 
-> **Written and reviewed by AI, only parts checked by a human.** Laith Rastanawi contributed directions and ideas and checked some parts. Verify before you use anything. See the [main README](../../README.md).
+> **Written and reviewed by AI, only parts checked by a human.** Verify before you use anything. See the [main README](../../README.md).
 
 **Read:** [`main.pdf`](main.pdf)
 
@@ -19,13 +19,11 @@ For 3 ≤ k ≤ n − 3, and modulo projective transformations:
 
 Nothing is claimed about realizations far from the standard one and from the family.
 
-## How it was checked
+## If you want to check it
 
-- By AI: several independent readings of all proofs.
-- By computer: claims 3 and 4 in part, and the tables, with exact arithmetic. For n = 8 some of the steps are computed modulo the prime 32003; the text explains why this is enough.
-- By a human: only parts, not the text as a whole.
-- Where to look first for a mistake: the bound for the dimension of the cone in Theorem 6.4, in particular the lemma on the fibres (Lemma 6.8). This is a guess by the AI, not a known gap.
-- Several theorem numbers in textbooks and older papers are quoted from other publications that cite them, because we could not open the books: [Sha13], [BCR98], [BH93], [Got66], [Sta78]. [GPS18], [Whe15] and [KZ95] were read in their arXiv versions.
+- **Key steps:** the bound for the dimension of the cone in Theorem 6.4, in particular the lemma on the fibres (Lemma 6.8).
+- **Computer:** claims 3 and 4 in part, and the tables, with exact arithmetic. For n = 8 some of the steps are computed modulo the prime 32003; the text explains why this is enough.
+- **Sources:** several theorem numbers in textbooks and older papers are quoted from other publications that cite them, because we could not open the books: [Sha13], [BCR98], [BH93], [Got66], [Sta78]. [GPS18], [Whe15] and [KZ95] were read in their arXiv versions.
 
 ## Files
 

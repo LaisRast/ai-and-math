@@ -1,6 +1,6 @@
 # A linking pairing for the stresses of a 4-polytope and its polar
 
-> **Written and reviewed by AI, only parts checked by a human.** Laith Rastanawi contributed directions and ideas and checked some parts. Verify before you use anything. See the [main README](../../README.md).
+> **Written and reviewed by AI, only parts checked by a human.** Verify before you use anything. See the [main README](../../README.md).
 
 **Read:** [`main.pdf`](main.pdf)
 
@@ -16,12 +16,11 @@ The edges of a 4-polytope P, with diagonals in its 2-faces, form a bar framework
 
 The existence of a canonical perfect pairing of this kind was stated by T. Braden in 2006, with a sketch of proof and without a formula. Whether the two pairings agree is left open.
 
-## How it was checked
+## If you want to check it
 
-- By AI: at least two readings of all proofs. Some of the sources could not be consulted; the text says which.
-- By computer: the statements and the steps of the main proofs were tested with exact arithmetic on many polytopes (Section 8). No proof depends on these computations. After the last clean-up of the programs all of them were run again, two in shortened form: `census.py full 8 8` on every tenth type (105 of 1054), and `random_polytopes.py` with 100 of the 537 samples. The numbers in the text for these two are from earlier full runs.
-- By a human: only parts, not the text as a whole.
-- Where to look first for a mistake: the proof that the pairing is perfect (Section 5), in particular Proposition 5.10. This is a guess by the AI, not a known gap.
+- **Key steps:** the proof that the pairing is perfect (Section 5), in particular Proposition 5.10.
+- **Computer:** the statements and the steps of the main proofs were tested with exact arithmetic on many polytopes (Section 8). No proof depends on these computations. After the last clean-up of the programs all of them were run again, two in shortened form: `census.py full 8 8` on every tenth type (105 of 1054), and `random_polytopes.py` with 100 of the 537 samples. The numbers in the text for these two are from earlier full runs.
+- **Sources:** some could not be consulted; the text says which.
 
 ## Files
 

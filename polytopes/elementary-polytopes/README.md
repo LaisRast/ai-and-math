@@ -1,6 +1,6 @@
 # Elementary polytopes
 
-> **Written and reviewed by AI, only parts checked by a human.** Laith Rastanawi contributed directions and ideas and checked some parts. Verify before you use anything. See the [main README](../../README.md).
+> **Written and reviewed by AI, only parts checked by a human.** Verify before you use anything. See the [main README](../../README.md).
 
 **Read:** [`main.pdf`](main.pdf) (329 pages; the introduction on the first pages has the main results)
 
@@ -32,12 +32,10 @@ A polytope of dimension d is called *elementary* if its toric number g₂ is 0; 
 
 The counterexample in claim 4 can be checked by hand and needs almost nothing from the rest.
 
-## How it was checked
+## If you want to check it
 
-- By AI: several readings of all proofs, the last one by readers that had not seen the earlier ones.
-- By computer: claims 1 to 4 and 6 do not depend on a computation, apart from the four colour theorem in claim 4. In claim 5 one vector is excluded by a computer, and in claim 7 the list of seven uses a finite computation. Many statements of Parts VI and VII rest on computations; the text says so at each of them. The programs also test most of the statements that are proved by hand. The counterexample was confirmed by two programs that share no code.
-- By a human: only parts, not the text as a whole.
-- Where to look first for a mistake: the description in dimension 4, on which most of the text rests: the count for the edges (Propositions 15.10 and 15.12) and the proof of Theorem 16.2. This is a guess by the AI, not a known gap.
+- **Key steps:** the description in dimension 4, on which most of the text rests: the count for the edges (Propositions 15.10 and 15.12) and the proof of Theorem 16.2.
+- **Computer:** claims 1 to 4 and 6 do not depend on a computation, apart from the four colour theorem in claim 4. In claim 5 one vector is excluded by a computer, and in claim 7 the list of seven uses a finite computation. Many statements of Parts VI and VII rest on computations; the text says so at each of them. The programs also test most of the statements that are proved by hand. The counterexample was confirmed by two programs that share no code.
 
 Some sources could not be consulted, or only in the version on the arXiv; then the numbers of quoted theorems may differ from the published version. In particular the number of the theorem of Courcelle that is used in Part VI, on pyramids of bounded tree-width, was not compared with the source.
 
